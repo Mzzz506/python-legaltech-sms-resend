@@ -1,0 +1,19 @@
+# python-legaltech-sms-resend
+
+> Typed Python workflow for resending a stuck verification code and recording delivery state.
+
+## What this repository proves
+
+User outcome: A typed intake-row decision with a runnable resend and delivery-state boundary.
+Use case: legal-tech verification follow-up
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiSmsClient`
+
+Infrai capabilities used: sms.resend, sms.events
+Runnable entry points: see README.md
+Verification sources: `tests/test_queue_worker.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
